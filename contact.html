@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Contact - Student Profile</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <!-- 1. HEADER & 3-PAGE NAVIGATION-->
+         <header>
+            <h1>My Official Website</h1>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="education2.html">Education</a>
+                <a href="contact.html"class="active">Contact</a>
+            </nav>
+         </header>
+
+         <!--2. CONTACT FORM SECTION-->
+         <section>
+            <h2>Contact Me</h2>
+            <p>Please fill in the form below to send a message or inquiry.</p>
+
+            <form action="#"method="post">
+                <lable for="fullname">Full Name:</lable>
+                <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+
+                <lable for="email">Email Address:</lable>
+                <input type="email" id="email" name="email" placeholder="ilyanif76@gmail.com" required>
+                <input type="tel" id="phone" name="phone" placeholder="017-3770641"
+
+                <lable for="purpose">Purpose of Contact:</lable>
+                <select id="purpose"name="purpose">
+                    <option value="general">General Inquiry</option>
+                    <option value="project">Project Collaboration</option>
+                    <option value="intership">Intership / Job Opportunity</option>
+                </select>
+
+                <lable for="message">Message:</lable>
+                <textarea id="message" name="message" rows="5" placeholder="Write your message here..."required></textarea>
+                
+                <button type="submit" class="btn-submit">Send Message</button>
+                <button type="reset" class="btn-reset">Reset</button>
+              </form>
+         </section>
+
+         <!--3. FOOTER-->
+         <footer>
+            <p>&copy;2026 Nur Farisha Damia Ilyani Binti Kamarul Azmi. All Rights Reserved</p>
+         </footer>
+    </body>
+</html>
